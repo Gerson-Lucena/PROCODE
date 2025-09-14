@@ -1,0 +1,177 @@
+{
+  "_version": "1.60.0",
+  "sap.app": {
+    "id": "appprocodeprodutos.fornecedores",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:lrop",
+      "version": "1.18.6",
+      "toolsId": "4dec1cd9-caa1-439d-953b-313cb5c4fef8"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/service/appProCodeProdutos/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "odataVersion": "4.0"
+        }
+      }
+    },
+    "crossNavigation": {
+      "inbounds": {
+        "appprocodeprodutosfornecedores-display": {
+          "semanticObject": "appprocodeprodutosfornecedores",
+          "action": "display",
+          "title": "{{appprocodeprodutosfornecedores-display.flpTitle}}",
+          "signature": {
+            "parameters": {},
+            "additionalParameters": "allowed"
+          }
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.120.13",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {},
+        "sap.fe.templates": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "appprocodeprodutos.fornecedores.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "operationMode": "Server",
+          "autoExpandSelect": true,
+          "earlyRequests": true
+        }
+      },
+      "@i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "uri": "i18n/i18n.properties"
+      }
+    },
+    "resources": {
+      "css": []
+    },
+    "routing": {
+      "config": {},
+      "routes": [
+        {
+          "pattern": ":?query:",
+          "name": "FornecedoresList",
+          "target": "FornecedoresList"
+        },
+        {
+          "pattern": "Fornecedores({key}):?query:",
+          "name": "FornecedoresObjectPage",
+          "target": "FornecedoresObjectPage"
+        },
+        {
+          "pattern": "Fornecedores({key})/produtos({key2}):?query:",
+          "name": "ProdutosObjectPage",
+          "target": "ProdutosObjectPage"
+        }
+      ],
+      "targets": {
+        "FornecedoresList": {
+          "type": "Component",
+          "id": "FornecedoresList",
+          "name": "sap.fe.templates.ListReport",
+          "options": {
+            "settings": {
+              "contextPath": "/Fornecedores",
+              "variantManagement": "Page",
+              "navigation": {
+                "Fornecedores": {
+                  "detail": {
+                    "route": "FornecedoresObjectPage"
+                  }
+                }
+              },
+              "controlConfiguration": {
+                "@com.sap.vocabularies.UI.v1.LineItem": {
+                  "tableSettings": {
+                    "type": "ResponsiveTable"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "FornecedoresObjectPage": {
+          "type": "Component",
+          "id": "FornecedoresObjectPage",
+          "name": "sap.fe.templates.ObjectPage",
+          "options": {
+            "settings": {
+              "editableHeaderContent": false,
+              "contextPath": "/Fornecedores",
+              "navigation": {
+                "produtos": {
+                  "detail": {
+                    "route": "ProdutosObjectPage"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "ProdutosObjectPage": {
+          "type": "Component",
+          "id": "ProdutosObjectPage",
+          "name": "sap.fe.templates.ObjectPage",
+          "options": {
+            "settings": {
+              "editableHeaderContent": false,
+              "contextPath": "/Fornecedores/produtos"
+            }
+          }
+        }
+      }
+    }
+  },
+  "sap.fiori": {
+    "registrationIds": [],
+    "archeType": "transactional"
+  }
+}

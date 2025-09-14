@@ -1,0 +1,6 @@
+ID;nome;descricao;preco;quantidadeEstoque;dataValidade;fornecedor_ID;createdAt;createdBy;modifiedAt;modifiedBy
+5fb96675-a6c7-40ff-91ba-b69818679760;Paracetamol 500mg;Analgésico e antipirético;19.99;200;2024-06-30;5fb96675-a6c7-40ff-91ba-b69818679760;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+7e0f3b5c-ac35-4df5-98c7-117a77faf0f0;Ibuprofeno 400mg;Anti-inflamatório não esteroidal;29.99;150;2024-08-31;5fb96675-a6c7-40ff-91ba-b69818679760;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+4531a30a-7578-47a1-942c-b3143e96b2e0;Amoxicilina 500mg;Antibiótico para infecções bacterianas;49.99;100;2024-12-31;7e0f3b5c-ac35-4df5-98c7-117a77faf0f0;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+756e217e-0b1c-48e5-9bd3-05e97c5aa107;Losartana 50mg;Antihipertensivo para controle da pressão arterial;39.99;80;2024-11-30;7e0f3b5c-ac35-4df5-98c7-117a77faf0f0;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+63064451-1fe2-4f96-883e-760b97a302b0;Omeprazol 20mg;Inibidor de bomba de prótons para tratamento de úlceras;24.99;120;2024-09-30;5fb96675-a6c7-40ff-91ba-b69818679760;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin

@@ -1,0 +1,6 @@
+ID;nome;cpf;email;pontosFidelidade;createdAt;createdBy;modifiedAt;modifiedBy
+5fb96675-a6c7-40ff-91ba-b69818679760;Ana Silva;12345678901;ana.silva@email.com;150;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+7e0f3b5c-ac35-4df5-98c7-117a77faf0f0;Carlos Oliveira;23456789012;carlos.oliveira@email.com;200;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+4531a30a-7578-47a1-942c-b3143e96b2e0;Fernanda Lima;34567890123;fernanda.lima@email.com;300;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+756e217e-0b1c-48e5-9bd3-05e97c5aa107;Julio Santos;45678901234;julio.santos@email.com;100;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+63064451-1fe2-4f96-883e-760b97a302b0;Mariana Costa;56789012345;mariana.costa@email.com;250;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
